@@ -12,7 +12,6 @@ map('n', 'J', 'mzJ`z<Cmd>delmarks z<CR>')
 map({ 'n', 'v', 'o' }, "'", '`', { noremap = true })
 map({ 'n', 'v', 'o' }, '`', "'", { noremap = true })
 
-map('n', '<leader>fs', vim.cmd.ClangdSwitchSourceHeader, { desc = 'Switch Source/Header' })
 map('n', '<leader>r', vim.lsp.buf.rename, { desc = 'Rename symbol' })
 map('n', '<leader>f/', Snacks.picker.grep, { desc = 'Grep (include all)' })
 map('n', '<leader>/', function()
