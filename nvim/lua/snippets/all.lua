@@ -9,5 +9,6 @@ return {
   s('email', t('mkuczera@proton.me')),
   s('gmail', t('mateuszkuczera3@gmail.com')),
   s('gh', t('github.com/Qczer')),
+  s('github', t('github.com/Qczer')),
   s('portfolio', t('qczer.github.io')),
 }
